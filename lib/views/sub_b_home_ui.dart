@@ -147,13 +147,17 @@ class _SubBHomeUiState extends State<SubBHomeUi> {
                 color: Colors.black,
               ),
             ),
-            SizedBox(height: 5),
+            SizedBox(height: 10),
             SizedBox(
-              width: heroSize,
-              height: heroSize,
-              child: Image.asset('assets/images/am.png', fit: BoxFit.contain),
+              child: Padding(
+                padding: EdgeInsets.symmetric(horizontal: 20 * scale),
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(10),
+                  child: Image.asset('assets/images/subB_pic.png', fit: BoxFit.contain),
+                ),
+              ),
             ),
-            SizedBox(height: 5),
+            SizedBox(height: 10),
             Expanded(
               child: ListView.separated(
                 padding: EdgeInsets.fromLTRB(16, 0, 16, 16),

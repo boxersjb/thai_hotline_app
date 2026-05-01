@@ -65,7 +65,6 @@ class _SubAHomeUiState extends State<SubAHomeUi> {
   @override
   Widget build(BuildContext context) {
     double scale = (MediaQuery.of(context).size.width / 360).clamp(0.85, 1.15);
-    double heroSize = 140 * scale;
     double iconBox = 44 * scale;
     return Scaffold(
       // AppBar with title
@@ -107,13 +106,17 @@ class _SubAHomeUiState extends State<SubAHomeUi> {
                 color: Colors.black,
               ),
             ),
-            SizedBox(height: 5),
+            SizedBox(height: 10),
             SizedBox(
-              width: heroSize,
-              height: heroSize,
-              child: Image.asset('assets/images/car.png', fit: BoxFit.contain),
+              child: Padding(
+                padding: EdgeInsets.symmetric(horizontal: 20 * scale),
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(10),
+                  child: Image.asset('assets/images/subA_pic.png', fit: BoxFit.contain),
+                ),
+              ),
             ),
-            SizedBox(height: 5),
+            SizedBox(height: 10),
             Expanded(
               child: ListView.separated(
                 padding: EdgeInsets.fromLTRB(16, 0, 16, 16),

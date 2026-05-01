@@ -33,7 +33,7 @@ class _SplashScreenUiState extends State<SplashScreenUi> {
               children: [
                 SizedBox(height: 250),
                 Center(
-                  child: Image.asset('assets/images/logo.jpg', width: 250),
+                  child: Image.asset('assets/images/logo.png', width: 250),
                 ),
 
                 SizedBox(height: 20),
