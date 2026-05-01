@@ -88,7 +88,7 @@ class AboutUi extends StatelessWidget {
             ),
             SizedBox(height: 4),
             Text(
-              'ชื่อสาขาวิชา: วิศวกรรมคอมพิวเตอร์',
+              'ชื่อสาขาวิชา: เทคโนโลยีดิจิทัลและนวัตกรรม',
               style: GoogleFonts.prompt(
                 fontSize: 16 * scale,
                 fontWeight: FontWeight.w600,
@@ -97,7 +97,7 @@ class AboutUi extends StatelessWidget {
             ),
             SizedBox(height: 4),
             Text(
-              'ชื่อคณะ: วิศวกรรมศาสตร์',
+              'ชื่อคณะ: ศิลปศาสตร์และวิทยาศาสตร์',
               style: GoogleFonts.prompt(
                 fontSize: 16 * scale,
                 fontWeight: FontWeight.w600,
